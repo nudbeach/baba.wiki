@@ -37,8 +37,8 @@ Which means with CDN config,
 * Deleting a message that safely processed doesn't work
 
 So, the right guide is to 
-For the clients as publishers/providers, it's ok
-For the client as subscribers/consumers, it's not ok
+* For the clients as publishers/providers, it's ok
+* For the clients as subscribers/consumers, it's not ok
 
-But if you're server fetches the messages from the queues and topics that sent from the clients out side of Aliyun such as mobile devices, on-prem data centers, the CDN perfectly matches with your intention
+But if you're server fetches the messages from the queues and topics that sent from the clients out side of Aliyun such as mobile devices, on-prem data centers, CDN perfectly matches with your intention
 
