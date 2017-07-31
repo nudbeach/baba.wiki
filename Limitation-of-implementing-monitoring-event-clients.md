@@ -2,5 +2,5 @@ According to MNS guide on portal (https://www.alibabacloud.com/help/doc-detail/2
 
 `CMS --(1. provide events)-> Queue on MNS <-(2. consume events)-- User clients`
 
-but for now, #1 is not allowed at any intl regions, Event Subscription configuration is not available
+but for now, #1 is not allowed at any intl regions and Event Subscription configuration is not available
 
