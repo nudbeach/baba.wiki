@@ -1,15 +1,5 @@
 When you try to run Get Object with Range 
 
-`GET /ObjectName HTTP/1.1`
-
-`Host: BucketName.oss-cn-hangzhou.aliyuncs.com`
-
-`Date: GMT Date`
-
-`Authorization: SignatureValue`
-
-`Range: bytes=ByteRange (Optional)`
-
 
 "If the range requirement is not met, the system transfers the entire file and does not include Content-Range in the result."
 
